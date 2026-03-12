@@ -1,0 +1,36 @@
+{
+  "typescript": true,
+  "metaFiles": [
+    {
+      "pattern": "resources/views/**/*.edge",
+      "reloadServer": false
+    }
+  ],
+  "commands": [
+    "@adonisjs/core/build/commands/index.js",
+    "@adonisjs/lucid/build/commands/index.js"
+  ],
+  "exceptionHandlerNamespace": "App/Exceptions/Handler",
+  "aliases": {
+    "App": "app",
+    "Config": "config",
+    "Database": "database",
+    "Contracts": "contracts",
+    "#constants": "app/constants"
+  },
+  "preloads": [
+    "./start/routes",
+    "./start/kernel"
+  ],
+  "providers": [
+    "./providers/AppProvider",
+    "@adonisjs/core/providers/AppProvider",
+    "@adonisjs/lucid/providers/LucidProvider",
+    "@adonisjs/auth/providers/AuthProvider",
+    "@adonisjs/validator/providers/ValidatorProvider"
+  ],
+  "aceProviders": [
+    "@adonisjs/core/providers/AceProvider",
+    "@adonisjs/lucid/providers/LucidProvider"
+  ]
+}

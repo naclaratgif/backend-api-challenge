@@ -1,0 +1,4 @@
+export const GATEWAY_NAMES = {
+  GATEWAY_ONE: 'GATEWAY_ONE',
+  GATEWAY_TWO: 'GATEWAY_TWO',
+} as const

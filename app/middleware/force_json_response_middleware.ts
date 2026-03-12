@@ -1,0 +1,9 @@
+import { HttpContext } from '@adonisjs/core/http'
+import { NextFn } from '@adonisjs/core/types/http'
+
+export default class ForceJsonResponseMiddleware {
+  async handle(ctx: HttpContext, next: NextFn) {
+    ctx.request.request.headers['accept'] = 'application/json'
+    return next()
+  }
+}
